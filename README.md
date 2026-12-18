@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Nikhil 👋
 
-<!--
-**nikhilnegi04/nikhilnegi04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Agentic AI & automation developer** building agents and workflows that turn repetitive work into hands-off systems.
 
-Here are some ideas to get you started:
+## What I work with
+- **JavaScript** for building agents and tooling
+- **n8n** for workflow automation
+- **MCP** for connecting LLMs to tools and data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+- 🔭 Building [project name]
+- 🌱 Learning [topic]
+
+## Get in touch
+- [LinkedIn](https://linkedin.com/in/your-profile)
+- [Email](mailto:you@example.com)
