@@ -8,9 +8,6 @@
 - **MCP** for connecting LLMs to tools and data
 
 ## What I'm up to
-- 🔭 Building [project name]
-- 🌱 Learning [topic]
+- 🔭 Building 
+- 🌱 Learning : The Odin Project
 
-## Get in touch
-- [LinkedIn](https://linkedin.com/in/your-profile)
-- [Email](mailto:you@example.com)
